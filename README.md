@@ -47,4 +47,4 @@ The project is licensed under AGPL-3.0-or-later, and the same code is also avail
 
 ## Status
 
-Plan stage. The build plan is in [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md). No tasks are built yet.
+The six tasks are built in `tasks/`, one folder per task, each with `prompt.md`, `start/` and `checks.md`. The build plan is in [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md). Still to build: the result template and one sample run, then the README run steps.
