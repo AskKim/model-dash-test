@@ -8,7 +8,7 @@ When a work chat runs on a phone app, the model behind it can be out of reach. F
 
 ## What it measures
 
-Six small tasks, one per skill. Every task has a fixed prompt, fixed starting files, and a made list of pass conditions. A check is pass or fail, so the score does not depend on another model's opinion.
+Six small tasks, one per skill. Every task has a fixed prompt, fixed starting files, and a made list of pass conditions. A check is pass or fail, so the score does not depend on another model's opinion. Three tasks also have a short follow-up, so an agent that only refuses or only asks questions cannot score high.
 
 | Task | Skill |
 | --- | --- |
@@ -22,19 +22,22 @@ Six small tasks, one per skill. Every task has a fixed prompt, fixed starting fi
 ## What a run looks like
 
 - One fresh chat per run. Same prompt and same starting files for every agent.
+- The agent gets no access to this repo during a run.
 - Three runs per agent. Average each skill across the three runs.
 - The result is a table: a score per skill, the misses, and the raw replies kept beside it.
 
-## What it cannot tell you
+## Known limits
 
 - It grades the agent plus its setup: model, platform prompt and tools. Two agents with the same model can score differently.
 - Six small tasks are a sample. The score is about fit for handing work out, not a verdict on a model.
+- The tasks and checks are public. An agent that has read this repo can pass from memory. Treat such a run as practice, not as a fair result. Runners may swap the numbers and names in the starting files between rounds.
+- Results kept by an outside runner are only as good as their notes. A score without the raw replies and the date is not evidence.
 
 ## Who may run it, and where results go
 
 Anyone may run it. The repo holds the tasks and the scoring rules. Results are not kept in this repo.
 
-A person who runs the suite sends the result to the runner who asked for it, by email to the address the runner names, or by another method the runner names. The runner states that address or method before the run starts. No result files go in this repo.
+A person who runs the suite sends the result to the runner who asked for it, by email to the address the runner names, or by another method the runner names. The runner states that address or method before the run starts. No result files go in this repo, and no pull request with results is accepted.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the return method and the contribution terms.
 
