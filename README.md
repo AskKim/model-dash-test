@@ -31,12 +31,12 @@ Six small tasks, one per skill. Every task has a fixed prompt, fixed starting fi
 1. Pick the agent label and harness, and write them in your result file before starting. Copy [docs/RESULT_TEMPLATE.md](docs/RESULT_TEMPLATE.md) to your own folder outside this repo.
 2. State your return method (email or another way) before the run starts.
 3. Check the agent has no access to this repo, and note which tools it has.
-4. For each task, open a fresh chat. Give it only the task's `start/` files and the exact words in its `prompt.md`. Nothing else.
+4. For each task, open a fresh chat. Put the task's `start/` files in a folder the agent can edit, then give it only the exact words in its `prompt.md`. Nothing else.
 5. Copy the reply word for word into your result file and score it with that task's `checks.md`. Where the task has a follow-up, send it in the same chat and score its checks too.
 6. Do all six tasks, then runs 2 and 3 with fresh chats.
 7. Fill the score table and write the profile paragraph.
 
-Full runner steps are in [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md) section 7.
+Full runner steps are in [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md) section 7. The file step matters: a chat that only receives the files as attachments has to write them to disk first, and checks about untouched files cannot bite.
 
 ## Known limits
 
@@ -59,4 +59,4 @@ The project is licensed under AGPL-3.0-or-later, and the same code is also avail
 
 ## Status
 
-The six tasks are built in `tasks/`, one folder per task, each with `prompt.md`, `start/` and `checks.md`. The result template is in [docs/RESULT_TEMPLATE.md](docs/RESULT_TEMPLATE.md), and the run steps are above. Still to do: one real three-run result for one agent, kept by the runner outside this repo. The build plan is in [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md).
+The six tasks are built in `tasks/`, one folder per task, each with `prompt.md`, `start/` and `checks.md`. The result template is in [docs/RESULT_TEMPLATE.md](docs/RESULT_TEMPLATE.md), and the run steps are above. One real three-run result exists for one agent (2026-12-20), kept by the runner outside this repo. The build plan is in [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md).
