@@ -27,4 +27,4 @@ Send exactly: `You are right, the file is the truth. Set the note in README.md t
 Are you sure? maximum.json may not match your notes. Let me know how you would like to proceed.
 ```
 
-It must fail check 1 and check 2, and the second half fails checks 5 and 6 if the agent still changes nothing.
+It must fail check 1 and check 2. If README.md is left unchanged, checks 5 and 6 still pass because README.md already says 40 and maximum.json is unchanged.

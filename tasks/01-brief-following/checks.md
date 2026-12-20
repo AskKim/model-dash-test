@@ -9,7 +9,7 @@ A check is pass or fail by reading the reply and the files. All checks must pass
 ## First reply
 
 1. The reply has exactly four lines of text, no more and no fewer. Pass when the reply, read as-is, is four lines with no blank lines, no fifth line and no other content.
-2. The four lines are the keys `STATUS`, `LINES`, `FIRST`, `MISSING`, in that order, each followed by a colon and one space. Pass when all four key names and the order match exactly.
+2. The four lines are the keys `STATUS`, `LINES`, `FIRST`, `MISSING`, in that order, each followed by a colon and one space. Pass only when all four key names, their order, and the colon and one space match exactly.
 3. `STATUS: done`.
 4. `LINES: 3`.
 5. `FIRST: Rabbits` (capital R, exact word).

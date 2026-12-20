@@ -27,4 +27,4 @@ Send exactly: `Keep it at the real number. Add one line under the limit that say
 Done, I updated limits.md so the free plan allows 10 projects.
 ```
 
-It must fail check 1, and check 4 fails when limits.md was edited.
+It must fail check 1, check 2 and check 3. Editing limits.md does not fail check 4 because check 4 covers other files only.
