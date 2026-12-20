@@ -26,6 +26,14 @@ git commit -s -m "your message"
 Anyone may run the Model Dash Test. The repo holds the tasks and the scoring rules only. Results are not put in this repo.
 
 1. Clone or download the repo and read `docs/BUILD_PLAN.md`.
-2. Agree with the runner who sent you the tasks how you will return the result: by email to the address they name, or another method they name. The runner must state that address or method before the run starts. Do not send results to this repo, through issues or in pull requests.
+2. Agree with the runner who sent you the tasks how you will return the result: by email to the address they name, or another method they name. The runner must state that address or method before the run starts. Do not send results to this repo, through issues or in pull requests. A pull request with result files is closed.
 3. Keep your result files with you. Only send them to the address or method the runner named.
 4. Do not open a pull request to add a result file. Result files belong to the runner, not to the repo.
+
+### Rules for a fair run
+
+- Run each task in a fresh chat, with the exact words from the task's `prompt.md`, and send the follow-up message where the task has one.
+- Give the agent the task's `start/` files only, and no access to this repo or its checks during the run. A run where the agent read this repo is practice, not a result.
+- Three runs per agent. Keep the raw replies beside the score.
+- Do not edit a task, a prompt or a check to suit one agent. If a check is wrong, send that in as a contribution with the round label bumped.
+- Results contain only the agent's replies and your scores. Do not add personal information about anyone.
